@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blood Connect</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <h1>🩸 Blood Connect</h1>
+
+  <button onclick="showDonor()">I am a Donor</button>
+  <button onclick="showRequest()">Need Blood</button>
+
+  <div id="request" class="card hidden">
+    <h2>Request Blood</h2>
+    <input id="blood" placeholder="Blood Group (O+, A-)">
+    <button onclick="sendRequest()">Send Request</button>
+  </div>
+
+  <div id="donor" class="card hidden">
+    <h2>Blood Request</h2>
+    <p id="reqText"></p>
+    <button onclick="accept()">Accept Donation</button>
+
+    <p>Rate Donor</p>
+    ⭐ ⭐ ⭐ ⭐ ⭐
+  </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

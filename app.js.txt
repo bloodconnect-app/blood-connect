@@ -1,0 +1,24 @@
+function showRequest() {
+  document.getElementById("request").classList.remove("hidden");
+  document.getElementById("donor").classList.add("hidden");
+}
+
+function showDonor() {
+  document.getElementById("donor").classList.remove("hidden");
+  document.getElementById("request").classList.add("hidden");
+}
+
+function sendRequest() {
+  let blood = document.getElementById("blood").value;
+  if (blood === "") {
+    alert("Enter blood group");
+    return;
+  }
+  document.getElementById("reqText").innerText =
+    "Blood Needed: " + blood;
+  showDonor();
+}
+
+function accept() {
+  alert("Donation Accepted. Thank you ❤️");
+}
